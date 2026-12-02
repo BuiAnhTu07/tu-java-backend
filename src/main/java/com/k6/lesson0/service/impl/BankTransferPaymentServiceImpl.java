@@ -1,7 +1,7 @@
 // Source code is decompiled from a .class file using FernFlower decompiler (from Intellij IDEA).
-package com.k6.lesson01.service.impl;
+package com.k6.lesson0.service.impl;
 
-import com.k6.lesson01.service.IPaymentService;
+import com.k6.lesson0.service.IPaymentService;
 
 public class BankTransferPaymentServiceImpl implements IPaymentService {
     public BankTransferPaymentServiceImpl() {

@@ -1,9 +1,9 @@
-package com.k6.lesson01;
+package com.k6.lesson0;
 
-import com.k6.lesson01.service.IPaymentService;
-import com.k6.lesson01.service.impl.BankTransferPaymentServiceImpl;
-import com.k6.lesson01.service.impl.CreditCardPaymentServiceImpl;
-import com.k6.lesson01.service.impl.MomoPaymentServiceImpl;
+import com.k6.lesson0.service.IPaymentService;
+import com.k6.lesson0.service.impl.BankTransferPaymentServiceImpl;
+import com.k6.lesson0.service.impl.CreditCardPaymentServiceImpl;
+import com.k6.lesson0.service.impl.MomoPaymentServiceImpl;
 
 public class Main {
     public static void main(String[] args) {

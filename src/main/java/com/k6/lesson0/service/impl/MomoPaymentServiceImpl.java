@@ -1,5 +1,5 @@
-package com.k6.lesson01.service.impl;
-import com.k6.lesson01.service.IPaymentService;
+package com.k6.lesson0.service.impl;
+import com.k6.lesson0.service.IPaymentService;
 
 public class MomoPaymentServiceImpl implements IPaymentService {
     public MomoPaymentServiceImpl() {
