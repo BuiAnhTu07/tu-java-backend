@@ -20,5 +20,7 @@ public class Main {
         System.out.println("10% Discount: " + calculator.calculateFinalPrice(originalPrice, percentageDiscount));
         System.out.println("100000 VNĐ: " + calculator.calculateFinalPrice(originalPrice, fixeDiscount));
         System.out.println("Combo Discount: " + calculator.calculateFinalPrice(originalPrice, customDiscount));
+        System.out.println("Student Discount: " + calculator.calculateFinalPrice(originalPrice, studentDiscount));
+
     }
 }
